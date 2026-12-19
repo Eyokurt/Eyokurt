@@ -1,5 +1,5 @@
 
-| ⚡ Electrical Student |
+[![Gitscout](https://gitscout.io/badge/Eyokurt.svg)](https://gitscout.io/u/Eyokurt)
 
 ---
 
